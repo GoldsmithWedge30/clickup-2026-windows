@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_clickup-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_clickup-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ClickUp 2026 is the Windows desktop edition of the work management platform from ClickUp, version 3.5.484. It puts the whole workspace in one window: tasks, docs, chat, goals, dashboards and time tracking sit in the same sidebar instead of five separate tabs. The desktop client is a native shell around the web app, with its own window, system tray, badge notifications and a local cache that keeps recent views open while the connection drops.
@@ -25,7 +25,7 @@ This page covers the Windows x64 build only: requirements, what is inside, setup
 ![ClickUp desktop app on Windows showing the sidebar with Home, Inbox, My Tasks and Posts and the project list with views](screenshots/clickup-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_clickup-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_clickup-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -133,7 +133,7 @@ Use the download button on this page — it opens the ClickUp 2026 3.5.484 offli
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_clickup-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_clickup-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
